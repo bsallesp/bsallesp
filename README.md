@@ -1,42 +1,34 @@
-# Bruno S Pereira
+### Bruno Salles Pereira
 
-Software developer — **.NET, Azure, AI integrations**. Cloud-native services and platform engineering.
+**Senior .NET / Azure Engineer** — C# · ASP.NET Core · SQL Server · Azure · AI automation
 
-Based in Florida, USA.
+Boca Raton, FL · open to remote (US) · [LinkedIn](https://www.linkedin.com/in/brunosallespereira) · [brunosallesdev@gmail.com](mailto:brunosallesdev@gmail.com)
 
-## Focus
+18 years building, rescuing and modernising .NET systems: undocumented legacy CRM, slow SQL Server queries, SharePoint-to-cloud migrations, CI/CD that people trust. Lately I spend the interesting hours giving LLMs safe, typed access to real systems — MCP servers, tool calling and RAG.
 
-I work on the .NET / Azure stack with emphasis on:
+### Featured work
 
-- **Backend services** — ASP.NET Core, minimal APIs, EF Core, gRPC, background workers.
-- **Cloud-native** — App Service, Functions, Container Apps, AKS, Service Bus, Cosmos DB.
-- **AI integrations** — Semantic Kernel, Azure OpenAI, retrieval pipelines, agent orchestration.
-- **Platform internals** — runtime/GC behavior, performance, diagnostics, observability.
+| Repository | What it is | Stack |
+|---|---|---|
+| **[dotnet-azure-reference](https://github.com/bsallesp/dotnet-azure-reference)** | Minimal API with pagination and ProblemDetails, EF Core migrations, Bicep infra and a GitHub Actions deploy using OIDC (no client secret). Tests run against SQL Server in Testcontainers. | .NET 10 · SQL Server · Bicep · GitHub Actions |
+| **[mcp-server-dotnet](https://github.com/bsallesp/mcp-server-dotnet)** | MCP server over stdio with three typed tools and a guard that accepts one read-only SELECT at a time, 50 rows max. Ships with a protocol smoke test. | C# · Model Context Protocol · SQLite |
+| **[azure-bicep-modules](https://github.com/bsallesp/azure-bicep-modules)** | Parameterised Bicep modules for App Service, Functions, Service Bus, Key Vault and Azure SQL, each with an optional private endpoint. Built and linted in CI. | Bicep · Azure |
 
-## Ecosystem engagement
+### What I work with
 
-These are the upstream projects I read regularly to deepen my .NET and Azure work. Forks below track issues and serve as the workspace for upstream contributions.
+- **Backend** — C#, ASP.NET Core, minimal APIs, EF Core, Blazor, background workers
+- **Data** — SQL Server tuning through execution plans, Azure SQL, schema migrations
+- **Cloud** — Azure Functions, Service Bus, API Management, Blob Storage, Key Vault, Entra ID, Application Insights, Bicep
+- **Delivery** — Azure DevOps, GitHub Actions, Docker, OpenTelemetry, Serilog
+- **AI** — Claude Code, MCP tool use, RAG with Azure AI Search, prompt orchestration
 
-### .NET runtime & framework
-- **[runtime](https://github.com/bsallesp/runtime)** — .NET runtime, BCL, GC, JIT.
-- **[aspnetcore](https://github.com/bsallesp/aspnetcore)** — ASP.NET Core internals and feature work.
+### Results I can point to
 
-### Azure
-- **[azure-sdk-for-net](https://github.com/bsallesp/azure-sdk-for-net)** — Azure SDK for .NET (clients, auth, integration patterns).
+- 6x faster reporting queries after reading execution plans instead of guessing
+- 40% shorter deploy time on Azure DevOps pipelines
+- 7,000+ documents migrated from SharePoint to Azure Blob Storage
+- An undocumented legacy CRM mapped into a technical reference the team could work from
 
-### AI on .NET
-- **[semantic-kernel](https://github.com/bsallesp/semantic-kernel)** — Microsoft Semantic Kernel, agent and plugin patterns for enterprise .NET.
+Certified **AZ-900** (Azure Fundamentals). Currently studying Computer Science at Palm Beach State College.
 
-### Cloud-native (cross-stack)
-- **[kubernetes](https://github.com/bsallesp/kubernetes)** — Kubernetes core, for platform context around AKS.
-- **[angular](https://github.com/bsallesp/angular)** — Angular framework, for full-stack .NET + Angular work.
-
-## Approach
-
-- Track upstream issues in the projects above with a daily-curated reading list.
-- Prefer focused, scoped contributions over breadth — one repo at a time, one PR at a time.
-- Reproduce issues end-to-end before opening a PR; ship with tests.
-
-## Contact
-
-[bsallesp@gmail.com](mailto:bsallesp@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bsallesp)
+<sub>Open to Senior .NET / Azure Engineer roles, remote in the US.</sub>
