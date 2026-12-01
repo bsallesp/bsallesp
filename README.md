@@ -1,20 +1,22 @@
-### Bruno Salles Pereira
+# Bruno Salles Pereira
 
-**Senior .NET / Azure Engineer** — C# · ASP.NET Core · SQL Server · Azure · AI automation
+**Senior .NET / Azure engineer** — C#, ASP.NET Core, SQL Server, Azure, and AI automation.
 
 Boca Raton, FL · open to remote (US) · [LinkedIn](https://www.linkedin.com/in/brunosallespereira) · [brunosallesdev@gmail.com](mailto:brunosallesdev@gmail.com)
 
-18 years building, rescuing and modernising .NET systems: undocumented legacy CRM, slow SQL Server queries, SharePoint-to-cloud migrations, CI/CD that people trust. Lately I spend the interesting hours giving LLMs safe, typed access to real systems — MCP servers, tool calling and RAG.
+Eighteen years shipping, rescuing and modernising .NET systems: an undocumented legacy CRM turned into a technical reference the team could actually work from, SQL Server queries made six times faster by reading execution plans instead of guessing, a SharePoint estate moved to Azure Blob Storage, CI/CD pipelines people stopped dreading. The part I find most interesting today is giving LLMs safe, typed access to real systems — MCP servers, tool calling and retrieval.
 
-### Featured work
+## Featured work
 
-| Repository | What it is | Stack |
+Three repositories, each written to be reviewed rather than skimmed.
+
+| Repository | What it shows | Stack |
 |---|---|---|
-| **[dotnet-azure-reference](https://github.com/bsallesp/dotnet-azure-reference)** | Minimal API with pagination and ProblemDetails, EF Core migrations, Bicep infra and a GitHub Actions deploy using OIDC (no client secret). Tests run against SQL Server in Testcontainers. | .NET 10 · SQL Server · Bicep · GitHub Actions |
-| **[mcp-server-dotnet](https://github.com/bsallesp/mcp-server-dotnet)** | MCP server over stdio with three typed tools and a guard that accepts one read-only SELECT at a time, 50 rows max. Ships with a protocol smoke test. | C# · Model Context Protocol · SQLite |
-| **[azure-bicep-modules](https://github.com/bsallesp/azure-bicep-modules)** | Parameterised Bicep modules for App Service, Functions, Service Bus, Key Vault and Azure SQL, each with an optional private endpoint. Built and linted in CI. | Bicep · Azure |
+| **[dotnet-azure-reference](https://github.com/bsallesp/dotnet-azure-reference)** | A .NET 10 service taken end to end: minimal API with ProblemDetails, EF Core migrations, unit and Testcontainers integration tests, Bicep infrastructure, and a GitHub Actions deploy using OIDC — no client secret anywhere. | .NET 10 · SQL Server · Bicep · Actions |
+| **[mcp-server-dotnet](https://github.com/bsallesp/mcp-server-dotnet)** | A Model Context Protocol server in C#, with three typed tools and a SQL guard that accepts one read-only SELECT at a time, 50 rows maximum, and rejects writes, comments and multi-statement input. Ships with a protocol smoke test you can run. | C# · MCP · SQLite |
+| **[azure-bicep-modules](https://github.com/bsallesp/azure-bicep-modules)** | Parameterised Bicep modules for App Service, Functions, Service Bus, Key Vault and Azure SQL, each with an optional private endpoint, built and linted in CI. | Bicep · Azure |
 
-### What I work with
+## What I work with
 
 - **Backend** — C#, ASP.NET Core, minimal APIs, EF Core, Blazor, background workers
 - **Data** — SQL Server tuning through execution plans, Azure SQL, schema migrations
@@ -22,13 +24,21 @@ Boca Raton, FL · open to remote (US) · [LinkedIn](https://www.linkedin.com/in/
 - **Delivery** — Azure DevOps, GitHub Actions, Docker, OpenTelemetry, Serilog
 - **AI** — Claude Code, MCP tool use, RAG with Azure AI Search, prompt orchestration
 
-### Results I can point to
+## How I work
 
-- 6x faster reporting queries after reading execution plans instead of guessing
-- 40% shorter deploy time on Azure DevOps pipelines
-- 7,000+ documents migrated from SharePoint to Azure Blob Storage
+- Integration tests against a real database, not a mock of one. Unit tests where they pay for themselves.
+- Infrastructure as code, and deploys that do not depend on a stored secret — federated credentials over client secrets.
+- Observability from the first commit: structured logs, traces and health checks.
+
+## Results I can point to
+
+- **6x faster** reporting queries after reading execution plans instead of guessing
+- **40% shorter** deploy time on Azure DevOps pipelines
+- **7,000+ documents** migrated from SharePoint to Azure Blob Storage
 - An undocumented legacy CRM mapped into a technical reference the team could work from
 
-Certified **AZ-900** (Azure Fundamentals). Currently studying Computer Science at Palm Beach State College.
+## Currently
+
+Finishing a Computer Science degree at Palm Beach State College while building the MCP work above in the open. Certified **AZ-900** (Azure Fundamentals).
 
 <sub>Open to Senior .NET / Azure Engineer roles, remote in the US.</sub>
