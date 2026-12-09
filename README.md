@@ -1,10 +1,10 @@
 # Bruno Salles Pereira
 
-**Senior .NET / Azure engineer** — C#, ASP.NET Core, SQL Server, Azure, and AI automation.
+**Solutions Architect** — .NET & Azure, cloud modernization and AI systems. C#, ASP.NET Core, SQL Server, Bicep.
 
 Boca Raton, FL · open to remote (US) · [LinkedIn](https://www.linkedin.com/in/brunosallespereira) · [brunosallesdev@gmail.com](mailto:brunosallesdev@gmail.com)
 
-Eighteen years shipping, rescuing and modernising .NET systems: an undocumented legacy CRM turned into a technical reference the team could actually work from, SQL Server queries made six times faster by reading execution plans instead of guessing, a SharePoint estate moved to Azure Blob Storage, CI/CD pipelines people stopped dreading. The part I find most interesting today is giving LLMs safe, typed access to real systems — MCP servers, tool calling and retrieval.
+Nearly twenty years shipping, rescuing and modernising .NET systems: an undocumented legacy CRM turned into a technical reference the team could actually work from, SQL Server queries made six times faster by reading execution plans instead of guessing, a SharePoint estate moved to Azure Blob Storage, CI/CD pipelines people stopped dreading. The part I find most interesting today is giving LLMs safe, typed access to real systems — MCP servers, tool calling and retrieval.
 
 ## Featured work
 
@@ -41,4 +41,4 @@ Three repositories, each written to be reviewed rather than skimmed.
 
 Finishing a Computer Science degree at Palm Beach State College while building the MCP work above in the open. Certified **AZ-900** (Azure Fundamentals).
 
-<sub>Open to Senior .NET / Azure Engineer roles, remote in the US.</sub>
+<sub>Open to Solutions Architect and Cloud Application Architect roles, remote in the US.</sub>
