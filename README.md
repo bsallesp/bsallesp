@@ -8,13 +8,15 @@ Nearly twenty years shipping, rescuing and modernising .NET systems: an undocume
 
 ## Featured work
 
-Three repositories, each written to be reviewed rather than skimmed.
+One throughline across three repositories: build a .NET service, provision its Azure platform, and expose business data to an AI client through a narrow, reviewable interface. GitHub Actions are currently disabled in these repositories; workflow files remain examples, and each README documents local validation.
 
 | Repository | What it shows | Stack |
 |---|---|---|
-| **[dotnet-azure-reference](https://github.com/bsallesp/dotnet-azure-reference)** | A .NET 10 service taken end to end: minimal API with ProblemDetails, EF Core migrations, unit and Testcontainers integration tests, Bicep infrastructure, and a GitHub Actions deploy using OIDC — no client secret anywhere. | .NET 10 · SQL Server · Bicep · Actions |
-| **[mcp-server-dotnet](https://github.com/bsallesp/mcp-server-dotnet)** | A Model Context Protocol server in C#, with three typed tools and a SQL guard that accepts one read-only SELECT at a time, 50 rows maximum, and rejects writes, comments and multi-statement input. Ships with a protocol smoke test you can run. | C# · MCP · SQLite |
-| **[azure-bicep-modules](https://github.com/bsallesp/azure-bicep-modules)** | Parameterised Bicep modules for App Service, Functions, Service Bus, Key Vault and Azure SQL, each with an optional private endpoint, built and linted in CI. | Bicep · Azure |
+| **[dotnet-azure-reference](https://github.com/bsallesp/dotnet-azure-reference)** | A .NET 10 service with minimal APIs, ProblemDetails, EF Core migrations, SQL Server integration tests and Bicep infrastructure. Includes build/test and OIDC deployment workflow examples; Actions are paused. | .NET 10 · SQL Server · Bicep |
+| **[mcp-server-dotnet](https://github.com/bsallesp/mcp-server-dotnet)** | A C# MCP server with three typed tools, a demo SQL guard, and a runnable stdio smoke test. The README distinguishes input filtering from database-enforced read-only permissions and documents production hardening steps. | C# · MCP · SQLite |
+| **[azure-bicep-modules](https://github.com/bsallesp/azure-bicep-modules)** | Parameterized modules for App Service, Functions, Service Bus, Key Vault and Azure SQL, with optional private endpoints and local build/lint instructions. | Bicep · Azure |
+
+[Follow the four-minute portfolio walkthrough](PORTFOLIO_WALKTHROUGH.md) for a guided tour of the design decisions, tests, and production boundaries across the three samples.
 
 ## What I work with
 
