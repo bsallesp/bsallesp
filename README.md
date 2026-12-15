@@ -16,6 +16,8 @@ One throughline across three repositories: build a .NET service, provision its A
 | **[mcp-server-dotnet](https://github.com/bsallesp/mcp-server-dotnet)** | A C# MCP server with three typed tools, a demo SQL guard, and a runnable stdio smoke test. The README distinguishes input filtering from database-enforced read-only permissions and documents production hardening steps. | C# · MCP · SQLite |
 | **[azure-bicep-modules](https://github.com/bsallesp/azure-bicep-modules)** | Parameterized modules for App Service, Functions, Service Bus, Key Vault and Azure SQL, with optional private endpoints and local build/lint instructions. | Bicep · Azure |
 
+[Follow the four-minute portfolio walkthrough](PORTFOLIO_WALKTHROUGH.md) for a guided tour of the design decisions, tests, and production boundaries across the three samples.
+
 ## What I work with
 
 - **Backend** — C#, ASP.NET Core, minimal APIs, EF Core, Blazor, background workers
